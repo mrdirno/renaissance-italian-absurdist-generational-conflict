@@ -1,0 +1,72 @@
+{
+  "book_id": "renaissance-italian-absurdist-generational-conflict",
+  "title": "The Stoic Horse of Piazza della Signoria",
+  "tagline": "In a Renaissance Florence where horses philosophize and carrots stand trial, a young painter must navigate the absurd conflict between his grandfather's chaotic artistry and his father's rigid ledgers.",
+  "target_words": 67315,
+  "actual_words": 67315,
+  "status": "SEED",
+  "license": "CC0",
+  "themes": [
+    "The Absurdity of Artistic Legacy",
+    "Generational Clash Between Art and Commerce",
+    "Stoic Resistance in a Chaotic World",
+    "The Search for Authenticity in a World of Copies"
+  ],
+  "chapters": [
+    {
+      "ch": 1,
+      "title": "The Stoic Horse of Piazza della Signoria",
+      "words": 6119
+    },
+    {
+      "ch": 2,
+      "title": "A Dry Breeze Named Compromise",
+      "words": 6119
+    },
+    {
+      "ch": 3,
+      "title": "The Inventory of Sin",
+      "words": 6119
+    },
+    {
+      "ch": 4,
+      "title": "A Liturgy of Chores",
+      "words": 6119
+    },
+    {
+      "ch": 5,
+      "title": "The Predator's Heart",
+      "words": 6119
+    },
+    {
+      "ch": 6,
+      "title": "The Drafty Condition of Freedom",
+      "words": 6119
+    },
+    {
+      "ch": 7,
+      "title": "A Victory of Earth and Shadow",
+      "words": 6119
+    },
+    {
+      "ch": 8,
+      "title": "The City's Memory in Stone",
+      "words": 6119
+    },
+    {
+      "ch": 9,
+      "title": "The North Side of the Statue",
+      "words": 6119
+    },
+    {
+      "ch": 10,
+      "title": "The Argument in the Mortar",
+      "words": 6119
+    },
+    {
+      "ch": 11,
+      "title": "A Parliament of Certainties",
+      "words": 6119
+    }
+  ]
+}
